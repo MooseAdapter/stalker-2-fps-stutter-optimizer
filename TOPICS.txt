@@ -1,0 +1,16 @@
+stalker-2-fps-stutter-optimizer
+stalker-2-fps-optimizer
+fps-optimizer
+stalker-2-fps
+resource-counters
+base-checklist
+crafting-queue
+raid-log
+test-run
+run-log
+preset-library
+stalker-2
+stalker-2-windows
+stalker-2-tool
+stalker-2-graphics-settings
+stalker-2-performance-presets

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mooseadapter.github.io/stalker-2-fps-stutter-optimizer/sitemap.xml
